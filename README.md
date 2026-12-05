@@ -2,6 +2,8 @@
 
 Jesus is Lord. This Windows 11 theme is a daily reminder of that truth. It includes 15 AI-generated Christian wallpapers at 1672 × 941 pixels with quotations from the public-domain [World English Bible](https://ebible.org/engwebp/). Some quotations are excerpts.
 
+Using an iPhone? See the [iPhone edition](./iPhone) for 15 portrait wallpapers and Photo Shuffle setup.
+
 ## Install the desktop theme
 
 1. [Download the theme pack](./The%20Work%20of%20Salvation%20-%20WEB.deskthemepack?raw=true) and double-click it in File Explorer.
